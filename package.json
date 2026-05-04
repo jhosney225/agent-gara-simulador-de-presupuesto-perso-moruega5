@@ -1,0 +1,6 @@
+{
+  "name": "agent-gara-simulador-de-presupuesto-perso-moruega5",
+  "version": "1.0.0",
+  "description": "Proyecto de Gara [Gen23]: simulador de presupuesto personal mensual",
+  "main": "index.js"
+}
